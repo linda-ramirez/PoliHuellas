@@ -1,0 +1,160 @@
+.adoption-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filters select, .filters button {
+    padding: 10px;
+    font-size: 16px;
+}
+
+.animals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Estilos generales */
+.animal-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+    padding: 15px;
+}
+
+.animal-card:hover {
+    transform: scale(1.05);
+}
+
+.animal-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.animal-card h2 {
+    margin: 10px 0;
+    font-size: 1.5em;
+}
+
+.animal-card p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.animal-description {
+    display: none;
+    padding: 10px;
+    color: #333;
+    border-top: 1px solid #ddd;
+    text-align: left;
+}
+
+.adopt-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.adopt-button:hover {
+    background-color: #218838;
+}
+
+/* Formulario de adopción */
+form {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    width: 50%;
+    margin: auto;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+form button {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #218838;
+}
+
+.animal-info {
+    background-color: #f9f9f9; /* Fondo suave para la información del animal */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd; /* Borde gris suave */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra sutil para darle profundidad */
+    margin-bottom: 30px; /* Espaciado debajo del contenedor */
+}
+
+.animal-info h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px; /* Espacio entre el título y la información */
+    color: #28a745; /* Un verde suave para el título */
+    text-align: center; /* Centrar el título */
+}
+
+.animal-info p {
+    font-size: 1.1em;
+    margin-bottom: 10px; /* Espaciado entre las filas de información */
+    color: #333; /* Color gris oscuro para el texto */
+}
+
+.animal-info strong {
+    color: #28a745; /* Color verde para las etiquetas de los campos */
+}
+
+.animal-info img {
+    width: 100%; /* Hace que la imagen ocupe todo el ancho disponible */
+    max-width: 400px; /* Limita el tamaño máximo de la imagen */
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0; /* Espaciado entre la imagen y el texto */
+    display: block;
+    margin-left: auto;
+    margin-right: auto; /* Centrar la imagen */
+}
